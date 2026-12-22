@@ -1,3 +1,6 @@
+.page-description {
+    max-width: 800px;
+}
 :root {
     --background: #101618;
     --surface: #192225;
