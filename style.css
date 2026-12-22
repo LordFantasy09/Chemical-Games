@@ -87,7 +87,8 @@ p {
 }
 
 .nav-container {
-    width: min(1200px, 92%);
+    width: 94%;
+    max-width: 1800px;
     min-height: 76px;
     margin: auto;
     display: flex;
