@@ -72,7 +72,8 @@ p {
 }
 
 .container {
-    width: min(1120px, 90%);
+    width: 94%;
+    max-width: 1800px;
     margin: 0 auto;
 }
 
