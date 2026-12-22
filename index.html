@@ -3,43 +3,595 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>Our Indie Game Studio</title>
-
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chemical Games | Independent Game Studio</title>
 </head>
 
 <body>
 
-    <header>
-        <h1>Our Game Studio</h1>
+<header class="header">
 
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="games.html">Games</a>
-            <a href="about.html">About</a>
+    <div class="nav-container">
+
+        <a href="#home" class="logo" data-page="home">
+            <span class="logo-icon">⬡</span>
+            CHEMICAL<span>GAMES</span>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="navigation" id="navigation" aria-label="Main navigation">
+            <a href="#home" class="nav-link active" data-page="home">Home</a>
+            <a href="#games" class="nav-link" data-page="games">Games</a>
+            <a href="#devlogs" class="nav-link" data-page="devlogs">Devlogs</a>
+            <a href="#about" class="nav-link" data-page="about">About</a>
+            <a href="#contact" class="nav-link" data-page="contact">Contact</a>
         </nav>
-    </header>
 
-    <main>
-        <section class="hero">
-            <h2>Welcome to Our Studio!</h2>
+    </div>
+
+</header>
+
+
+<main>
+
+<section id="home" class="page active">
+
+    <div class="hero">
+
+        <div class="hero-content">
+
+            <div class="eyebrow">INDEPENDENT GAME STUDIO</div>
+
+            <h1>CHEMICAL GAMES</h1>
+
+            <h2>Indie Games. Unexpected Experiences.</h2>
 
             <p>
-                We're two brothers creating indie games!
+                A small independent game studio creating games across
+                different genres, from exploration adventures to
+                simulators and beyond.
             </p>
 
-            <a href="games.html" class="button">
-                Explore Our Games
-            </a>
-        </section>
-    </main>
+            <div class="hero-buttons">
 
-    <footer>
-        <p>Our Indie Game Studio</p>
-    </footer>
+                <a href="#games" class="btn btn-primary" data-page="games">
+                    Explore Games →
+                </a>
+
+                <a href="#about" class="btn btn-secondary" data-page="about">
+                    About Us
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+                    <div class="eyebrow">OUR PROJECTS</div>
+                    <h2>Featured Game</h2>
+                </div>
+
+                <a href="#games" class="text-link" data-page="games">
+                    View All Games →
+                </a>
+
+            </div>
+
+
+            <div class="featured-game">
+
+                <div class="featured-image">
+                    <span>⬡</span>
+                    <p>GAME ARTWORK COMING SOON</p>
+                </div>
+
+                <div class="featured-info">
+
+                    <span class="badge">IN DEVELOPMENT</span>
+
+                    <h3>Mining Simulator</h3>
+
+                    <p>
+                        Explore a vast underground world, discover
+                        valuable resources, upgrade your equipment,
+                        and uncover a mysterious story hidden
+                        beneath the surface.
+                    </p>
+
+                    <a href="#game-mining" class="btn btn-primary" data-page="game-mining">
+                        Learn More →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="section section-dark">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+                    <div class="eyebrow">DEVELOPMENT NEWS</div>
+                    <h2>Latest Updates</h2>
+                </div>
+
+                <a href="#devlogs" class="text-link" data-page="devlogs">
+                    All Devlogs →
+                </a>
+
+            </div>
+
+            <div class="cards">
+
+                <div class="card">
+
+                    <span class="badge">COMING SOON</span>
+
+                    <h3>Development Updates</h3>
+
+                    <p>
+                        Follow our progress as we work on
+                        our first games.
+                    </p>
+
+                    <a href="#devlogs" class="text-link" data-page="devlogs">
+                        Read More →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="section">
+
+        <div class="container home-about">
+
+            <div class="eyebrow">OUR STUDIO</div>
+
+            <h2>About Chemical Games</h2>
+
+            <p>
+                Chemical Games is an independent game development
+                studio founded by two brothers passionate about
+                creating unique gaming experiences.
+            </p>
+
+            <a href="#about" class="btn btn-secondary" data-page="about">
+                Our Story →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section id="games" class="page">
+
+    <div class="container page-content">
+
+        <div class="eyebrow">OUR CREATIONS</div>
+
+        <h1>Our Games</h1>
+
+        <p class="page-description">
+            Explore our projects, upcoming releases,
+            playable demos, and free games.
+        </p>
+
+
+        <div class="game-tabs">
+
+            <button class="game-tab active" type="button" data-tab="paid">
+                Games & Demos
+            </button>
+
+            <button class="game-tab" type="button" data-tab="free">
+                Free Games
+            </button>
+
+        </div>
+
+
+        <div id="paid" class="game-category active">
+
+            <div class="cards">
+
+                <div class="game-card">
+
+                    <div class="game-card-image">
+                        <span>⬡</span>
+                    </div>
+
+                    <div class="game-card-content">
+
+                        <span class="badge">IN DEVELOPMENT</span>
+
+                        <h2>Mining Simulator</h2>
+
+                        <p>
+                            Explore underground, collect resources,
+                            upgrade equipment, and uncover a mystery.
+                        </p>
+
+                        <a href="#game-mining" class="btn btn-primary" data-page="game-mining">
+                            View Game →
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div id="free" class="game-category">
+
+            <div class="empty-state">
+
+                <div class="empty-icon">⬡</div>
+
+                <h2>No Free Games Yet</h2>
+
+                <p>
+                    Our free games will appear here
+                    when they become available.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section id="game-mining" class="page">
+
+    <div class="container page-content">
+
+        <a href="#games" class="text-link" data-page="games">
+            ← Back to Games
+        </a>
+
+
+        <div class="game-banner">
+            <span>⬡</span>
+        </div>
+
+
+        <div class="eyebrow">CHEMICAL GAMES PRESENTS</div>
+
+        <h1>Mining Simulator</h1>
+
+        <span class="badge">IN DEVELOPMENT</span>
+
+        <p class="page-description">
+            Explore, mine, discover, and uncover
+            the secrets buried underground.
+        </p>
+
+
+        <div class="content-block">
+
+            <h2>About This Game</h2>
+
+            <p>
+                Mining Simulator is a 2D mining and exploration
+                game where players dig deep underground,
+                discover valuable resources, and upgrade
+                their mining equipment.
+            </p>
+
+            <p>
+                But beneath the surface lies something mysterious.
+                As miners begin disappearing, you'll explore
+                the underground world to uncover what happened.
+            </p>
+
+        </div>
+
+
+        <div class="content-block">
+
+            <h2>Where to Buy</h2>
+
+            <p>
+                Purchase options will appear here
+                when the game becomes available.
+            </p>
+
+            <div class="store-buttons">
+
+                <span class="store-placeholder">itch.io: Coming Soon</span>
+
+                <span class="store-placeholder">Steam: Coming Soon</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="content-block">
+
+            <h2>Playable Demo</h2>
+
+            <div class="demo-box">
+
+                <div class="empty-icon">⬡</div>
+
+                <h3>No Demo Available Yet</h3>
+
+                <p>
+                    If a demo is released, you'll be able
+                    to find it here.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section id="devlogs" class="page">
+
+    <div class="container page-content">
+
+        <div class="eyebrow">BEHIND THE SCENES</div>
+
+        <h1>Development Logs</h1>
+
+        <p class="page-description">
+            Follow the development of our games,
+            read progress updates, and discover
+            what we're working on.
+        </p>
+
+
+        <div class="cards">
+
+            <div class="card">
+
+                <span class="badge">COMING SOON</span>
+
+                <h2>Our First Devlog</h2>
+
+                <p>
+                    Our development updates will
+                    appear here.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="section section-dark">
+
+        <div class="container newsletter">
+
+            <div class="eyebrow">STAY UPDATED</div>
+
+            <h2>Subscribe to Our Updates</h2>
+
+            <p>
+                Get news about upcoming games,
+                development progress, and new releases.
+            </p>
+
+            <div class="newsletter-form">
+
+                <label for="newsletter-email" class="visually-hidden">
+                    Email address
+                </label>
+
+                <input
+                    type="email"
+                    id="newsletter-email"
+                    placeholder="Your email address"
+                    disabled
+                >
+
+                <button class="btn btn-primary" type="button" disabled>
+                    Coming Soon
+                </button>
+
+            </div>
+
+            <p class="small-text">
+                Email subscriptions will become available later.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section id="about" class="page">
+
+    <div class="container page-content">
+
+        <div class="eyebrow">WHO WE ARE</div>
+
+        <h1>About Chemical Games</h1>
+
+        <p class="page-description">
+            Two brothers. One independent game studio.
+        </p>
+
+
+        <div class="content-block">
+
+            <h2>Our Story</h2>
+
+            <p>
+                Our story is coming soon.
+            </p>
+
+        </div>
+
+
+        <div class="content-block">
+
+            <h2>Meet the Developers</h2>
+
+            <div class="cards">
+
+                <div class="card">
+
+                    <div class="developer-icon">01</div>
+
+                    <h3>Co-Founder</h3>
+
+                    <p>
+                        Developer profile coming soon.
+                    </p>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="developer-icon">02</div>
+
+                    <h3>Co-Founder</h3>
+
+                    <p>
+                        Developer profile coming soon.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="content-block">
+
+            <h2>Our Vision</h2>
+
+            <p>
+                We want to create games across a wide
+                variety of genres, exploring new ideas,
+                interesting mechanics, and memorable
+                experiences along the way.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section id="contact" class="page">
+
+    <div class="container page-content">
+
+        <div class="eyebrow">GET IN TOUCH</div>
+
+        <h1>Contact Us</h1>
+
+        <p class="page-description">
+            Have a question, suggestion, or something
+            you'd like to share with Chemical Games?
+        </p>
+
+
+        <div class="contact-card">
+
+            <div class="contact-icon">✉</div>
+
+            <h2>Studio Email</h2>
+
+            <p>
+                For general inquiries and questions,
+                you can contact us through our studio email.
+            </p>
+
+            <div class="email-placeholder">
+                Studio Email Coming Soon
+            </div>
+
+        </div>
+
+
+        <div class="content-block">
+
+            <h2>Find Us Online</h2>
+
+            <p>
+                Our itch.io profile, YouTube channel,
+                and other social media accounts
+                will appear here when available.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+
+<footer class="footer">
+
+    <div class="container footer-content">
+
+        <div>
+            © <span id="footer-year"></span> Chemical Games
+        </div>
+
+        <div>
+            Independent Game Studio
+        </div>
+
+    </div>
+
+</footer>
 
 </body>
 </html>
